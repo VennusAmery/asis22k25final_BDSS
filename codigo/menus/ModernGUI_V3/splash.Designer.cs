@@ -50,11 +50,11 @@ namespace Interfac_V3
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(312, 401);
+            this.label1.Location = new System.Drawing.Point(209, 401);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(70, 25);
+            this.label1.Size = new System.Drawing.Size(316, 25);
             this.label1.TabIndex = 2;
-            this.label1.Text = "label1";
+            this.label1.Text = "Bárbara Saldaña 0901-22-9136";
             // 
             // timer1
             // 
@@ -75,6 +75,7 @@ namespace Interfac_V3
             this.Name = "splash";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "splash";
+            this.Load += new System.EventHandler(this.splash_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

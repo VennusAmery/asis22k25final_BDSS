@@ -36,8 +36,16 @@ namespace Interfac_V3
 
         private void btnSeguridad_Click(object sender, EventArgs e)
         {
-            //FormPrincipal forma = new FormPrincipal();
-            //forma.Show();
+            using (var splash = new Capa_Vista_Seguridad.Frm_Login())
+            {
+                splash.ShowDialog();
+            }
+
+
+            Capa_Vista_Seguridad.Frm_Login frm = new Capa_Vista_Seguridad.Frm_Login();
+            frm.FormClosed += (s, args) => this.Show();
+            frm.Show();
+            this.Hide();
         }
 
         private void btnSalir_Click(object sender, EventArgs e)
@@ -57,8 +65,16 @@ namespace Interfac_V3
 
         private void btnPropio_Click(object sender, EventArgs e)
         {
-            //FormPrincipal forma = new FormPrincipal();
-            //forma.Show();
+            using (var splash = new Capa_Vista_Bancos.Frm_Slash())
+            {
+                splash.ShowDialog();
+            }
+
+
+            Capa_Vista_Bancos.Frm_Login frm = new Capa_Vista_Bancos.Frm_Login();
+            frm.FormClosed += (s, args) => this.Show();
+            frm.Show();
+            this.Hide();
         }
     }
 }

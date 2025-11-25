@@ -26,5 +26,10 @@ namespace Interfac_V3
                 //b.ShowDialog();
             }
         }
+
+        private void splash_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
